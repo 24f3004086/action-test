@@ -1,0 +1,14 @@
+name: My GitHub Action
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 24f3004086@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
